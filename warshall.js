@@ -8,8 +8,7 @@ const warshall = (V, E) => {
         row[0] = E[i][0];
         row[1] = E[i][1];
         matrix[i] = row;
-    }
-    let vertices = V.length;
+    }    
     for (const z of V) {
         for (const x of V) {
             for (const y of V) {

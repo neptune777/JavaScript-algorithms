@@ -1,0 +1,22 @@
+{
+  "name": "javascript-algorithms",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dfmetsa.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/neptune777/JavaScript-algorithms.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/neptune777/JavaScript-algorithms/issues"
+  },
+  "homepage": "https://github.com/neptune777/JavaScript-algorithms#readme",
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
