@@ -2,11 +2,7 @@
 
 ## Run dfmetsa.js and its tests
 
-Open a terminal in this project folder:
-
-```text
-C:\Users\Matti\Documents_\JavaScript\JavaScript algorithms
-```
+Open a terminal in the repository root (the folder containing `package.json`).
 
 Install the project dependencies before running the tests for the first time:
 
